@@ -1,0 +1,47 @@
+{
+  "summary": {
+    "version": "v148-clean-engraving-layout",
+    "systems": 1,
+    "measures": 4,
+    "notes": 5,
+    "rests": 2,
+    "beams": 1,
+    "tieSlurs": 0,
+    "clefChanges": 0,
+    "compressed": 2,
+    "accidentals": 0,
+    "dynamics": 1,
+    "articulations": 1,
+    "bboxOk": true,
+    "monotonicOk": true
+  },
+  "structure0": {
+    "keyFifths": 0,
+    "timeSignature": "4/4",
+    "repeatStart": true
+  },
+  "structure1": {
+    "keyFifths": 1,
+    "clef2": "F4",
+    "repeatEnd": true,
+    "repeatTimes": 2,
+    "endingStart": true,
+    "endingNumber": "ending"
+  },
+  "layoutSummary": {
+    "version": "v148-clean-engraving-layout",
+    "systems": 1,
+    "measures": 4,
+    "notes": 5,
+    "rests": 2,
+    "beams": 1,
+    "tieSlurs": 0,
+    "clefChanges": 0,
+    "compressed": 2,
+    "accidentals": 0,
+    "dynamics": 1,
+    "articulations": 1,
+    "bboxOk": true,
+    "monotonicOk": true
+  }
+}

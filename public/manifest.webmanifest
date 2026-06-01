@@ -1,0 +1,21 @@
+{
+  "name": "Piano Engine — Practice & Score Studio",
+  "short_name": "Piano Engine",
+  "description": "Ứng dụng luyện piano với khuông nhạc, waterfall, 88 phím và Score Studio.",
+  "lang": "vi",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#061426",
+  "theme_color": "#061426",
+  "categories": ["music", "education", "productivity"],
+  "icons": [
+    { "src": "/icons/pwa-192.svg", "sizes": "192x192", "type": "image/svg+xml", "purpose": "any maskable" },
+    { "src": "/icons/pwa-512.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Luyện tập", "short_name": "Luyện tập", "url": "/?workspace=practice", "description": "Mở màn luyện tập piano" },
+    { "name": "Score Studio", "short_name": "Soạn nhạc", "url": "/?workspace=composer", "description": "Mở không gian soạn nhạc" }
+  ]
+}

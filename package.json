@@ -1,0 +1,41 @@
+{
+  "name": "piano-v191-clean-hotfix",
+  "version": "1.91.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node node_modules/vite/bin/vite.js --host 0.0.0.0",
+    "build": "node node_modules/vite/bin/vite.js build",
+    "preview": "node node_modules/vite/bin/vite.js preview --host 0.0.0.0",
+    "verify:v180-deps": "node tools/verify-v180-dependencies.mjs",
+    "test:v177-score-interaction": "node tests/musescore-like-score-interaction-v177-regression.mjs",
+    "test:v178-page-staff": "node tests/musescore-page-staff-layout-v178-regression.mjs",
+    "test:v180-hybrid-composer": "npm run verify:v180-deps && node tests/hybrid-musicxml-mei-composer-v180-regression.mjs",
+    "test:v181-visible-command-path": "node tests/hybrid-visible-command-path-v181-regression.mjs",
+    "test:v182-palette-command": "node tests/professional-palette-command-system-v182-regression.mjs",
+    "test:v183-selection-inspector": "node tests/real-selection-inspector-editing-v183-regression.mjs",
+    "test:v184-roundtrip": "node tests/musicxml-roundtrip-verification-v184-regression.mjs",
+    "test:v185-playback-edited-score": "node tests/playback-from-edited-score-v185-regression.mjs",
+    "test:v186-ui-polish": "node tests/professional-composer-ui-polish-v186-regression.mjs",
+    "test:v187-palette-reliability": "node tests/full-palette-reliability-v187-regression.mjs",
+    "test:v188-staff-hit-test": "node tests/true-staff-hit-test-note-placement-v188-regression.mjs",
+    "test:v189-editing-workflow": "node tests/editing-workflow-pro-v189-regression.mjs",
+    "test:v191-musicxml-professional": "node tests/musicxml-import-export-professional-verification-v191-regression.mjs",
+    "test:v191-clean-suite": "npm run test:v177-score-interaction && npm run test:v178-page-staff && npm run test:v180-hybrid-composer && npm run test:v181-visible-command-path && npm run test:v182-palette-command && npm run test:v183-selection-inspector && npm run test:v184-roundtrip && npm run test:v185-playback-edited-score && npm run test:v186-ui-polish && npm run test:v187-palette-reliability && npm run test:v188-staff-hit-test && npm run test:v189-editing-workflow && npm run test:v191-musicxml-professional",
+    "test:release": "npm run test:v191-clean-suite && npm run build"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "jszip": "latest",
+    "opensheetmusicdisplay": "latest",
+    "pixi.js": "7.4.2",
+    "react": "latest",
+    "react-dom": "latest",
+    "smplr": "^0.26.0",
+    "verovio": "6.2.0",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "typescript": "latest"
+  }
+}

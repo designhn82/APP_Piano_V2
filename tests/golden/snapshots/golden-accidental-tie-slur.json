@@ -1,0 +1,79 @@
+{
+  "summary": {
+    "version": "v148-clean-engraving-layout",
+    "systems": 1,
+    "measures": 3,
+    "notes": 6,
+    "rests": 1,
+    "beams": 0,
+    "tieSlurs": 3,
+    "clefChanges": 0,
+    "compressed": 0,
+    "accidentals": 3,
+    "dynamics": 0,
+    "articulations": 0,
+    "bboxOk": true,
+    "monotonicOk": true
+  },
+  "tieSlurCount": 3,
+  "firstMeasureEvents": [
+    {
+      "pitches": [
+        66
+      ],
+      "voice": 1,
+      "notation": {
+        "dots": 0,
+        "notehead": "normal",
+        "stemDirection": "auto",
+        "visible": true,
+        "printObject": true,
+        "offsetX": 0,
+        "offsetY": 0
+      }
+    },
+    {
+      "pitches": [
+        65
+      ],
+      "voice": 1,
+      "notation": {
+        "dots": 0,
+        "accidental": "natural",
+        "notehead": "normal",
+        "stemDirection": "auto",
+        "visible": true,
+        "printObject": true,
+        "offsetX": 0,
+        "offsetY": 0
+      }
+    },
+    {
+      "pitches": [
+        66
+      ],
+      "voice": 1,
+      "notation": {
+        "dots": 0,
+        "notehead": "normal",
+        "stemDirection": "auto",
+        "visible": true,
+        "printObject": true,
+        "offsetX": 0,
+        "offsetY": 0
+      }
+    },
+    {
+      "voice": 1,
+      "notation": {
+        "dots": 0,
+        "notehead": "normal",
+        "stemDirection": "auto",
+        "visible": true,
+        "printObject": true,
+        "offsetX": 0,
+        "offsetY": 0
+      }
+    }
+  ]
+}

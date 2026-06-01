@@ -1,0 +1,62 @@
+{
+  "summary": {
+    "version": "v148-clean-engraving-layout",
+    "systems": 1,
+    "measures": 2,
+    "notes": 11,
+    "rests": 1,
+    "beams": 3,
+    "tieSlurs": 0,
+    "clefChanges": 0,
+    "compressed": 0,
+    "accidentals": 0,
+    "dynamics": 0,
+    "articulations": 0,
+    "bboxOk": true,
+    "monotonicOk": true
+  },
+  "xPositions": [
+    101,
+    154,
+    224,
+    272,
+    570,
+    598,
+    629,
+    659,
+    692,
+    721,
+    751,
+    782
+  ],
+  "beams": [
+    {
+      "measureIndex": 0,
+      "beams": [
+        {
+          "items": 2,
+          "direction": "down",
+          "x1": 217,
+          "x2": 265
+        }
+      ]
+    },
+    {
+      "measureIndex": 1,
+      "beams": [
+        {
+          "items": 4,
+          "direction": "down",
+          "x1": 563,
+          "x2": 653
+        },
+        {
+          "items": 4,
+          "direction": "down",
+          "x1": 686,
+          "x2": 775
+        }
+      ]
+    }
+  ]
+}

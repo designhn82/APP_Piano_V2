@@ -1,0 +1,358 @@
+{
+  "summary": {
+    "version": "v148-clean-engraving-layout",
+    "systems": 2,
+    "measures": 5,
+    "notes": 14,
+    "rests": 2,
+    "beams": 2,
+    "tieSlurs": 0,
+    "clefChanges": 0,
+    "compressed": 8,
+    "accidentals": 4,
+    "dynamics": 1,
+    "articulations": 1,
+    "bboxOk": true,
+    "monotonicOk": true
+  },
+  "systems": [
+    {
+      "index": 0,
+      "measures": [
+        {
+          "measureIndex": 0,
+          "staff1": [
+            {
+              "x": 82,
+              "y": 70,
+              "bbox": {
+                "x1": 66,
+                "y1": 36,
+                "x2": 98,
+                "y2": 82
+              },
+              "heads": [
+                {
+                  "midi": 60,
+                  "x": 82,
+                  "y": 70,
+                  "accidental": ""
+                }
+              ],
+              "dots": 0,
+              "rest": false,
+              "duration": "quarter"
+            },
+            {
+              "x": 117,
+              "y": 67,
+              "bbox": {
+                "x1": 101,
+                "y1": 33,
+                "x2": 133,
+                "y2": 79
+              },
+              "heads": [
+                {
+                  "midi": 62,
+                  "x": 117,
+                  "y": 67,
+                  "accidental": ""
+                }
+              ],
+              "dots": 0,
+              "rest": false,
+              "duration": "eighth"
+            },
+            {
+              "x": 143,
+              "y": 63,
+              "bbox": {
+                "x1": 127,
+                "y1": 29,
+                "x2": 159,
+                "y2": 75
+              },
+              "heads": [
+                {
+                  "midi": 64,
+                  "x": 143,
+                  "y": 63,
+                  "accidental": ""
+                }
+              ],
+              "dots": 0,
+              "rest": false,
+              "duration": "eighth"
+            },
+            {
+              "x": 169,
+              "y": 60,
+              "bbox": {
+                "x1": 153,
+                "y1": 26,
+                "x2": 185,
+                "y2": 72
+              },
+              "heads": [
+                {
+                  "midi": 65,
+                  "x": 169,
+                  "y": 60,
+                  "accidental": ""
+                }
+              ],
+              "dots": 0,
+              "rest": false,
+              "duration": "sixteenth"
+            },
+            {
+              "x": 195,
+              "y": 56,
+              "bbox": {
+                "x1": 179,
+                "y1": 22,
+                "x2": 211,
+                "y2": 68
+              },
+              "heads": [
+                {
+                  "midi": 67,
+                  "x": 195,
+                  "y": 56,
+                  "accidental": ""
+                }
+              ],
+              "dots": 0,
+              "rest": false,
+              "duration": "sixteenth"
+            },
+            {
+              "x": 221,
+              "y": 53,
+              "bbox": {
+                "x1": 205,
+                "y1": 19,
+                "x2": 237,
+                "y2": 65
+              },
+              "heads": [
+                {
+                  "midi": 69,
+                  "x": 221,
+                  "y": 53,
+                  "accidental": ""
+                }
+              ],
+              "dots": 0,
+              "rest": false,
+              "duration": "eighth"
+            },
+            {
+              "x": 247,
+              "y": 49,
+              "bbox": {
+                "x1": 231,
+                "y1": 15,
+                "x2": 263,
+                "y2": 61
+              },
+              "heads": [
+                {
+                  "midi": 71,
+                  "x": 247,
+                  "y": 49,
+                  "accidental": ""
+                }
+              ],
+              "dots": 0,
+              "rest": false,
+              "duration": "eighth"
+            },
+            {
+              "x": 273,
+              "y": 46,
+              "bbox": {
+                "x1": 257,
+                "y1": 34,
+                "x2": 289,
+                "y2": 80
+              },
+              "heads": [
+                {
+                  "midi": 72,
+                  "x": 273,
+                  "y": 46,
+                  "accidental": ""
+                }
+              ],
+              "dots": 0,
+              "rest": false,
+              "duration": "quarter"
+            }
+          ],
+          "staff2": [],
+          "beams1": 2,
+          "ties1": 0,
+          "directions": 1
+        },
+        {
+          "measureIndex": 1,
+          "staff1": [
+            {
+              "x": 335,
+              "y": 60,
+              "bbox": {
+                "x1": 309,
+                "y1": 26,
+                "x2": 351,
+                "y2": 72
+              },
+              "heads": [
+                {
+                  "midi": 66,
+                  "x": 335,
+                  "y": 60,
+                  "accidental": "#"
+                }
+              ],
+              "dots": 0,
+              "rest": false,
+              "duration": "quarter"
+            },
+            {
+              "x": 382,
+              "y": 60,
+              "bbox": {
+                "x1": 356,
+                "y1": 26,
+                "x2": 398,
+                "y2": 72
+              },
+              "heads": [
+                {
+                  "midi": 65,
+                  "x": 382,
+                  "y": 60,
+                  "accidental": "♮"
+                }
+              ],
+              "dots": 0,
+              "rest": false,
+              "duration": "quarter"
+            },
+            {
+              "x": 430,
+              "y": 56,
+              "bbox": {
+                "x1": 404,
+                "y1": 22,
+                "x2": 446,
+                "y2": 68
+              },
+              "heads": [
+                {
+                  "midi": 68,
+                  "x": 430,
+                  "y": 56,
+                  "accidental": "#"
+                }
+              ],
+              "dots": 0,
+              "rest": false,
+              "duration": "quarter"
+            },
+            {
+              "x": 477,
+              "y": 56,
+              "bbox": {
+                "x1": 451,
+                "y1": 22,
+                "x2": 493,
+                "y2": 68
+              },
+              "heads": [
+                {
+                  "midi": 67,
+                  "x": 477,
+                  "y": 56,
+                  "accidental": "♮"
+                }
+              ],
+              "dots": 0,
+              "rest": false,
+              "duration": "quarter"
+            }
+          ],
+          "staff2": [],
+          "beams1": 0,
+          "ties1": 0,
+          "directions": 0
+        },
+        {
+          "measureIndex": 2,
+          "staff1": [],
+          "staff2": [
+            {
+              "x": 583,
+              "y": 108,
+              "rest": false,
+              "duration": "half"
+            },
+            {
+              "x": 666,
+              "y": 104,
+              "rest": true,
+              "duration": "quarter"
+            },
+            {
+              "x": 715,
+              "y": 101,
+              "rest": false,
+              "duration": "quarter"
+            }
+          ],
+          "beams1": 0,
+          "ties1": 0,
+          "directions": 1
+        },
+        {
+          "measureIndex": 3,
+          "staff1": [],
+          "staff2": [],
+          "beams1": 0,
+          "ties1": 0,
+          "directions": 0
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "measures": [
+        {
+          "measureIndex": 4,
+          "staff1": [
+            {
+              "x": 187,
+              "y": 49,
+              "bbox": {
+                "x1": 173,
+                "y1": 33,
+                "x2": 201,
+                "y2": 65
+              },
+              "heads": [],
+              "dots": 0,
+              "rest": true,
+              "duration": "quarter"
+            }
+          ],
+          "staff2": [],
+          "beams1": 0,
+          "ties1": 0,
+          "directions": 0
+        }
+      ]
+    }
+  ]
+}

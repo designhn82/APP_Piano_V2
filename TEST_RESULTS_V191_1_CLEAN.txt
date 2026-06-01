@@ -1,0 +1,22 @@
+Piano v191.1 Clean Hotfix
+
+Fixed:
+- v177 interaction test no longer fails when central Score Studio version is v178.
+- CHAY_1_LAN.bat now runs test:v191-clean-suite instead of obsolete v177-only test.
+- RUN_ONCE.sh now runs current clean suite.
+
+Cleaned:
+- Removed obsolete root TEST_RESULTS_V160-V189 files.
+- Removed obsolete docs before v178.
+- Removed obsolete regression tests no longer referenced by package.json.
+- Removed unused tools except verify-v180-dependencies.mjs.
+- node_modules and dist are not packaged.
+
+Verified in build environment:
+- npm run test:v191-clean-suite: OK
+- npm run build: OK
+- npm audit --audit-level=moderate: 0 vulnerabilities
+
+Notes:
+- Verovio is optional-safe. If unavailable, app uses fallback SVG renderer instead of crashing Vite.
+- Vite still warns about a large chunk; this is a bundle optimization warning, not a runtime error.
